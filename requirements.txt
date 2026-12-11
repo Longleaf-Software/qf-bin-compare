@@ -1,0 +1,14 @@
+# qf-bin-compare runtime dependencies
+#
+# Tested with Python 3.10+. Install with:
+#   pip install -r requirements.txt
+#
+# numpy is required for binary parsing and array math.
+# scipy is optional — provides distance_transform_edt for the fire-front
+# Hausdorff and IoU metrics. Without scipy these metrics fall back to a
+# slower pure-numpy implementation, but the verdict is unaffected (mass
+# conservation is the final verdict, spatial metrics are info-only by
+# default).
+
+numpy>=1.24
+scipy>=1.10
